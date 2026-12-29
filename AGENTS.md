@@ -1,4 +1,4 @@
-# AGENTS.md — Working Guide for AI Agents on `scoop-bucket`
+# AGENTS.md: Working Guide for AI Agents on `scoop-bucket`
 
 `nomancry-inprod/scoop-bucket` is the official [Scoop](https://scoop.sh) package bucket for **[NC (Nomancry)](https://github.com/nomancry-inprod/nomancry)** on Windows.
 
