@@ -1,0 +1,8 @@
+# scoop-bucket (`nomancry-inprod/scoop-bucket`)
+
+> Official Scoop bucket distributing the Nomancry (`nc` v4.4.0) compiler manifest for Windows.
+
+## Primary Links
+- [README](README.md): Install and upgrade commands via `scoop`
+- [Agent Guide](AGENTS.md): Manifest update and verification rules
+- [bucket/nc.json](bucket/nc.json): Scoop package manifest
