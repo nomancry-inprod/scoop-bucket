@@ -1,12 +1,12 @@
 {
-  "version": "3.5.0",
+  "version": "4.0.0",
   "description": "NC programming language compiler with capability checks, contracts and ISO C99 code generation.",
   "homepage": "https://nomancry-inprod.github.io/nomancry/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/nomancry-inprod/nomancry/releases/download/v3.5.0/nc-windows-x86_64.zip",
-      "hash": "b6a5b15eb229f652b2bd701b70d7403fff2ac16d2d0729598e7409508b8bc4a4"
+      "url": "https://github.com/nomancry-inprod/nomancry/releases/download/v4.0.0/nc-windows-x86_64.zip",
+      "hash": "83e764a33b5328e51a260ad6b1cf30697df2cfd7ed5127ffd010f86d90e19069"
     }
   },
   "bin": "nc.exe",
